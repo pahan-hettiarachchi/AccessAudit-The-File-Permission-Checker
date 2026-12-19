@@ -1,0 +1,24 @@
+[
+  {
+    "name": "shared_config.txt",
+    "rules": [
+      {"sid": "S-1-1-0", "allow": true, "mask": 2}
+    ]
+  },
+  {
+    "name": "sample_records.csv",
+    "rules": [
+      {"sid": "S-1-5-11", "allow": true, "mask": 1}
+    ]
+  },
+  {
+    "name": "private_notes.txt",
+    "rules": [
+      {"sid": "S-1-5-18", "allow": true, "mask": 2032127}
+    ]
+  },
+  {
+    "name": "unknown.txt",
+    "rules": []
+  }
+]
